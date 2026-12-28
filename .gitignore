@@ -1,0 +1,6 @@
+*.out
+*.exe
+a.out
+.vscode/
+.verify-helper/cache/
+.verify-helper/markdown/

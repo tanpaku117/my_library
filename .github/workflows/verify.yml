@@ -1,0 +1,27 @@
+name: verify
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -U online-judge-verify-helper
+      - name: Clone ACL
+        run: git clone --depth 1 https://github.com/atcoder/ac-library.git /tmp/ac-library
+      - name: Run oj-verify
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GITHUB_PAT }}
+          CPLUS_INCLUDE_PATH: /tmp/ac-library
+        run: oj-verify all
