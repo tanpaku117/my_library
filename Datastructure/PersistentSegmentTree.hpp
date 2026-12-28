@@ -94,6 +94,7 @@ private:
 public:
     PersistentSegmentTree()=default;
     explicit PersistentSegmentTree(int n):n(n){}
+    const Node& operator[](int k)const{return node[k];}
     int build(){
         return build_empty(0,n);
     }
