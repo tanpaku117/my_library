@@ -1,10 +1,10 @@
 #pragma once
-#include"Template/Template.hpp"
+#include<vector>
 
-template<typename T=ll>
+template<typename T=long long>
 struct BinaryIndexedTree{
     int sz,log;
-    vector<T> data;
+    std::vector<T> data;
     BinaryIndexedTree(int sz):sz(sz),log(1),data(sz,0){while(log<sz)log<<=1;}
 
     void add(int pos,T x){
