@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install dependencies
-        run: pip install -U online-judge-verify-helper
+        run: pip install -U online-judge-verify-helper "setuptools<81"
       - name: Clone ACL
         run: git clone --depth 1 https://github.com/atcoder/ac-library.git /tmp/ac-library
       - name: Run oj-verify
