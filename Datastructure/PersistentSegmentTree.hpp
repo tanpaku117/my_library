@@ -164,4 +164,44 @@ public:
         S sum=e();
         return min_left(r,time,0,n,sum,f);
     }
+    template<typename T>
+    int kth(int time,T k)const{
+        assert(time>=0);
+        assert(0<=k&&k<node[time].data);
+        int l=0,r=n;
+        while(r-l>1){
+            int mid=(r+l)/2;
+            auto ansL=node[node[time].l].data;
+            if(k<ansL){
+                time=node[time].l;
+                r=mid;
+            }else{
+                k-=ansL;
+                time=node[time].r;
+                l=mid;
+            }
+        }
+        return l;
+    }
+    template<typename T>
+    int kth(int tl,int tr,T k)const{
+        assert(tl>=0&&tr>=0);
+        assert(0<=k&&k<node[tr].data-node[tl].data);
+        int l=0,r=n;
+        while(r-l>1){
+            int mid=(l+r)/2;
+            auto ansL=node[node[tr].l].data-node[node[tl].l].data;
+            if(k<ansL){
+                tl=node[tl].l;
+                tr=node[tr].l;
+                r=mid;
+            }else{
+                k-=ansL;
+                tl=node[tl].r;
+                tr=node[tr].r;
+                l=mid;
+            }
+        }
+        return l;
+    }
 };  

@@ -26,21 +26,7 @@ int main(){
         int l,r,k;
         cin>>l>>r>>k;
         int tl=timer[l],tr=timer[r];
-        int low=0,high=200010;
-        while(high-low>1){
-            int mid=(high+low)/2;
-            int ansL=seg[seg[tr].l].data-seg[seg[tl].l].data;
-            if(k<ansL){
-                tl=seg[tl].l;
-                tr=seg[tr].l;
-                high=mid;
-            }else{
-                k-=ansL;
-                tl=seg[tl].r;
-                tr=seg[tr].r;
-                low=mid;
-            }
-        }
-        cout<<v[low]<<"\n";
+        int idx=seg.kth(tl,tr,k);
+        cout<<v[idx]<<"\n";
     }
 }
