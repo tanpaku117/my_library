@@ -1,6 +1,6 @@
 #define PROBLEM "https://judge.yosupo.jp/problem/range_kth_smallest"
 #include"Template/Template.hpp"
-#include"Datastructure/PersistentSegmentTree.hpp"
+#include"DataStructure/PersistentSegmentTree.hpp"
 
 int N,Q;
 int a[200010],b[200010],timer[200010];

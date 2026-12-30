@@ -1,6 +1,6 @@
 #define PROBLEM "https://judge.yosupo.jp/problem/point_add_range_sum"
 #include "Template/Template.hpp"
-#include "Datastructure/BinaryIndexedTree.hpp"
+#include "DataStructure/BinaryIndexedTree.hpp"
 
 int N,Q;
 ll a[500010];

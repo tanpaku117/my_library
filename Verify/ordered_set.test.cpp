@@ -1,6 +1,6 @@
 #define PROBLEM "https://judge.yosupo.jp/problem/ordered_set"
 #include"Template/Template.hpp"
-#include"Datastructure/PersistentSegmentTree.hpp"
+#include"DataStructure/PersistentSegmentTree.hpp"
 
 int N,Q;
 int a[500010],t[500010],x[500010];
