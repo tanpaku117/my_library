@@ -14,5 +14,6 @@
 "Verify/point_add_range_sum.test.cpp": "2026-12-30 14:36:04 +0900",
 "Verify/point_set_range_composite.test.cpp": "2026-12-30 14:36:04 +0900",
 "Verify/primality_test.test.cpp": "2026-12-30 16:24:48 +0900",
+"Verify/sort_points_by_argument.test.cpp": "2027-01-01 22:29:36 +0900",
 "Verify/subset_convolution.test.cpp": "2026-12-30 23:41:17 +0900"
 }
