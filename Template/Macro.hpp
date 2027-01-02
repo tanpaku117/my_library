@@ -4,10 +4,10 @@
 #pragma GCC optimize("unroll-loops")
 #define each(i,...) for(auto&& i:__VA_ARGS__)
 #define each2(i,j,...) for(auto&& [i,j]:__VA_ARGS__)
-#define rep(i, n) for (ll i = 0; i < (int)(n); i++)
-#define rep2(i,s,n) for (ll i = (s); i < (int)(n); i++) 
-#define rep3(i,n) for (ll i = 1; i <= (int)(n); i++)
-#define rep4(i,n) for (ll i = (int)(n)-1;i >= 0;i--)
+#define rep(i, n) for (ll i = 0; i < (ll)(n); i++)
+#define rep2(i,s,n) for (ll i = (s); i < (ll)(n); i++) 
+#define rep3(i,n) for (ll i = 1; i <= (ll)(n); i++)
+#define rep4(i,n) for (ll i = (ll)(n)-1;i >= 0;i--)
 #define Yes(a) cout<<(a?"Yes":"No")<<"\n"
 #define YES(a) cout<<(a?"YES":"NO")<<"\n"
 #define Takahashi(a) cout<<(a?"Takahashi":"Aoki")<<"\n"
